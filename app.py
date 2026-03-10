@@ -1,7 +1,4 @@
 print("Hello! I am learning Git step by step.")
-
-name = input("Enter your name: ")
-
-print("Welcome", name)
-
-print("This project is for learning Git.")
+print("Git is very powerful.")
+print("Git learning is fun")
+print ("I am enjoying learning Git.")
